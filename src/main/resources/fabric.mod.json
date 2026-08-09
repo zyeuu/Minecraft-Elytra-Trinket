@@ -33,6 +33,7 @@
 	"depends": {
 		"fabricloader": ">=${loader_version}",
 		"fabric-entity-events-v1": ">=${fabric_api_version}",
+		"fabric-events-interaction-v0": ">=${fabric_api_version}",
 		"fabric-rendering-v1": ">=${fabric_api_version}",
 		"trinkets": ">=${trinkets_api_version}",
 		"minecraft": "~${minecraft_version}",

@@ -51,7 +51,7 @@ dependencies {
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
 	// Fabric API
-	["fabric-entity-events-v1", "fabric-rendering-v1"].each {
+	["fabric-entity-events-v1", "fabric-events-interaction-v0", "fabric-rendering-v1"].each {
 		module -> modImplementation(fabricApi.module(module, project.fabric_api_version))
 	}
 	modLocalRuntime "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}" // Required for testing because Trinkets expects "fabric-api" to be present.

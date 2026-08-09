@@ -8,5 +8,6 @@ public final class MainEntrypoint implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ServerTools.registerFlight();
+		ServerTools.registerElytraUse();
 	}
 }
